@@ -1,0 +1,15 @@
+{
+    "brokerId": "",
+    "userId": "",
+    "password": "",
+    "appId": "",
+    "authCode": "",
+    "mdFront": "",
+    "tdFront": "",
+    "risk": {
+        "maxTotalLoss": 10000.0,
+        "maxOrdersPerSecond": 5,
+        "maxCancelCount": 500,
+        "enableLimitCheck": true
+    }
+}

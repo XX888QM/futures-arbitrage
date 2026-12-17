@@ -1,0 +1,25 @@
+build/
+*.exe
+*.o
+*.obj
+.DS_Store
+*.user
+CMakeCache.txt
+CMakeFiles/
+
+# Local account, session and strategy files
+login.json
+workspace.json
+strategy_state*.json
+.env
+.env.*
+!.env.example
+
+# Locally supplied trading SDK dependencies
+/ctp/include/
+/ctp/include_672/
+/ctp/simnow/
+/ctp/jees/
+/ctp/ronghang/
+*.dll
+*.lib
